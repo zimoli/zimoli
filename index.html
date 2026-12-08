@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>紫茉莉.ME · 产品与文档</title>
+    <!-- 使用柔和的自然色调，体现“紫茉莉”的静谧感 -->
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #f9f6f0;
+            font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+            color: #2e2a28;
+            line-height: 1.6;
+            padding: 2rem 1rem;
+            display: flex;
+            justify-content: center;
+        }
+
+        .page {
+            max-width: 1100px;
+            width: 100%;
+            background: #fffcf9;
+            border-radius: 2rem;
+            box-shadow: 0 12px 30px rgba(0, 0, 0, 0.05), 0 4px 8px rgba(0, 0, 0, 0.02);
+            padding: 2.5rem 2rem;
+            border: 1px solid #efe5dd;
+        }
+
+        /* 大标题 */
+        .site-title {
+            font-size: 3rem;
+            font-weight: 500;
+            letter-spacing: -0.02em;
+            color: #4a3b34;
+            border-bottom: 2px solid #e3d6cd;
+            padding-bottom: 1.25rem;
+            margin-bottom: 2.5rem;
+            display: flex;
+            align-items: baseline;
+            justify-content: space-between;
+            flex-wrap: wrap;
+        }
+
+        .site-title .me {
+            font-size: 1.2rem;
+            font-weight: 400;
+            color: #a38d82;
+            letter-spacing: 0.02em;
+            margin-left: auto;
+        }
+
+        /* 通用区块 */
+        .section {
+            margin-bottom: 3rem;
+        }
+
+        .section-heading {
+            font-size: 1.5rem;
+            font-weight: 500;
+            color: #5f4e45;
+            margin-bottom: 1.25rem;
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+        }
+
+        .section-heading span {
+            background: #e9ddd5;
+            font-size: 0.9rem;
+            font-weight: 400;
+            color: #6b5a50;
+            padding: 0.2rem 0.8rem;
+            border-radius: 30px;
+            letter-spacing: 0.01em;
+        }
+
+        /* 卡片网格 */
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+            gap: 1rem;
+        }
+
+        .card {
+            background: #ffffff;
+            border-radius: 1.2rem;
+            padding: 1.2rem 1.5rem;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.02), 0 1px 2px rgba(0, 0, 0, 0.03);
+            border: 1px solid #f0e8e2;
+            transition: all 0.15s ease;
+            text-decoration: none;
+            color: inherit;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .card:hover {
+            background: #fefcfb;
+            border-color: #d9c9bf;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.04);
+            transform: translateY(-2px);
+        }
+
+        .card-title {
+            font-size: 1.3rem;
+            font-weight: 500;
+            color: #3e332e;
+            margin-bottom: 0.15rem;
+            letter-spacing: -0.01em;
+        }
+
+        .card-sub {
+            font-size: 0.85rem;
+            color: #a08e83;
+            text-transform: uppercase;
+            letter-spacing: 0.03em;
+            margin-top: 0.2rem;
+            border-top: 1px solid #f0e6df;
+            padding-top: 0.6rem;
+            display: flex;
+            justify-content: space-between;
+        }
+
+        /* 独立APP板块——特殊样式：当前为空，用一个轻提示 */
+        .empty-note {
+            background: #faf5f0;
+            border-radius: 1.2rem;
+            padding: 1.5rem 2rem;
+            color: #9c8a7e;
+            border: 1px dashed #dbcbbf;
+            text-align: center;
+            font-size: 1rem;
+            font-style: italic;
+        }
+
+        /* 关于我们区块 */
+        .about-block {
+            background: #faf5f0;
+            border-radius: 1.5rem;
+            padding: 2rem 2.2rem;
+            border: 1px solid #efe0d6;
+            margin-top: 0.5rem;
+        }
+
+        .about-text {
+            max-width: 750px;
+            color: #4f423b;
+            font-size: 1.05rem;
+            line-height: 1.8;
+        }
+
+        .about-text strong {
+            color: #6b4f3e;
+            font-weight: 500;
+        }
+
+        /* 页脚 */
+        .footer {
+            margin-top: 3.5rem;
+            padding-top: 1.5rem;
+            border-top: 1px solid #e9ddd5;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            color: #a08e83;
+            font-size: 0.9rem;
+            flex-wrap: wrap;
+            gap: 0.8rem;
+        }
+
+        .footer .copyright {
+            letter-spacing: 0.01em;
+        }
+
+        .footer .dot {
+            display: inline-block;
+            width: 6px;
+            height: 6px;
+            background: #c9b6a9;
+            border-radius: 50%;
+            margin: 0 0.5rem;
+            vertical-align: middle;
+        }
+
+        /* 针对小屏幕调整 */
+        @media (max-width: 600px) {
+            .page {
+                padding: 1.8rem 1.2rem;
+                border-radius: 1.5rem;
+            }
+
+            .site-title {
+                font-size: 2.2rem;
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 0.3rem;
+            }
+
+            .site-title .me {
+                margin-left: 0;
+                font-size: 1rem;
+            }
+
+            .grid {
+                grid-template-columns: 1fr;
+            }
+
+            .about-block {
+                padding: 1.5rem;
+            }
+        }
+
+        /* 辅助间距 */
+        .mt-1 { margin-top: 0.5rem; }
+        .mb-0 { margin-bottom: 0; }
+    </style>
+</head>
+<body>
+    <div class="page">
+        <!-- 主标题 -->
+        <div class="site-title">
+            紫茉莉.ME
+            <span class="me">Z I M O L I · 产品集</span>
+        </div>
+
+        <!-- WordPress 主题 -->
+        <div class="section">
+            <div class="section-heading">
+                WordPress 主题
+                <span>Theme</span>
+            </div>
+            <div class="grid">
+                <div class="card">
+                    <div class="card-title">ZML-Flat</div>
+                    <div class="card-sub">Flat 设计 · 轻量</div>
+                </div>
+                <div class="card">
+                    <div class="card-title">ZML-Pure</div>
+                    <div class="card-sub">纯粹极简 · 专注</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- WordPress 插件 -->
+        <div class="section">
+            <div class="section-heading">
+                WordPress 插件
+                <span>Plugin</span>
+            </div>
+            <div class="grid">
+                <div class="card">
+                    <div class="card-title">ZML-Frame</div>
+                    <div class="card-sub">基础框架</div>
+                </div>
+                <div class="card">
+                    <div class="card-title">ZML-Down</div>
+                    <div class="card-sub">下载管理</div>
+                </div>
+                <div class="card">
+                    <div class="card-title">ZML-SEO</div>
+                    <div class="card-sub">搜索引擎优化</div>
+                </div>
+                <div class="card">
+                    <div class="card-title">ZML-Paint</div>
+                    <div class="card-sub">代码高亮</div>
+                </div>
+                <div class="card">
+                    <div class="card-title">ZML-Visit</div>
+                    <div class="card-sub">访问统计</div>
+                </div>
+                <div class="card">
+                    <div class="card-title">ZML-Slug</div>
+                    <div class="card-sub">别名优化</div>
+                </div>
+                <div class="card">
+                    <div class="card-title">ZML-Push</div>
+                    <div class="card-sub">收录推送</div>
+                </div>
+                <div class="card">
+                    <div class="card-title">ZML-Static</div>
+                    <div class="card-sub">静态缓存</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 独立 APP -->
+        <div class="section">
+            <div class="section-heading">
+                独立 APP
+                <span>Application</span>
+            </div>
+            <div class="empty-note">
+                ⏳ 正在精心打磨，敬请期待
+            </div>
+        </div>
+
+        <!-- 关于我们 -->
+        <div class="section">
+            <div class="section-heading">
+                关于我们
+                <span>About</span>
+            </div>
+            <div class="about-block">
+                <div class="about-text">
+                    <strong>紫茉莉.ME</strong> 是紫茉莉系列产品的网站，主要包括 WordPress 主题、WordPress 插件和其他独立 APP 的产品主页和说明文档。网站当前正在改版中，请耐心等待新版本。
+                </div>
+            </div>
+        </div>
+
+        <!-- 页脚 -->
+        <div class="footer">
+            <div class="copyright">
+                © 2026 紫茉莉.ME
+                <span class="dot"></span>
+                保留所有权利
+            </div>
+            <div class="version-note">
+                🌿 改版进行时
+            </div>
+        </div>
+    </div>
+</body>
+</html>
