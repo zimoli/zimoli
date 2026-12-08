@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>紫茉莉.ME · 产品与文档</title>
-    <!-- 使用柔和的自然色调，体现“紫茉莉”的静谧感 -->
+    <!-- 蓝色调主题：深邃、冷静、专业 -->
     <style>
         * {
             margin: 0;
@@ -13,9 +13,9 @@
         }
 
         body {
-            background: #f9f6f0;
+            background: #eef4fa;  /* 极浅的蓝灰背景 */
             font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
-            color: #2e2a28;
+            color: #1e2b3c;
             line-height: 1.6;
             padding: 2rem 1rem;
             display: flex;
@@ -25,11 +25,11 @@
         .page {
             max-width: 1100px;
             width: 100%;
-            background: #fffcf9;
+            background: #f7fafd;  /* 带蓝调的白色 */
             border-radius: 2rem;
-            box-shadow: 0 12px 30px rgba(0, 0, 0, 0.05), 0 4px 8px rgba(0, 0, 0, 0.02);
+            box-shadow: 0 12px 30px rgba(20, 50, 80, 0.08), 0 4px 8px rgba(0, 0, 0, 0.02);
             padding: 2.5rem 2rem;
-            border: 1px solid #efe5dd;
+            border: 1px solid #d4e0ec;
         }
 
         /* 大标题 */
@@ -37,8 +37,8 @@
             font-size: 3rem;
             font-weight: 500;
             letter-spacing: -0.02em;
-            color: #4a3b34;
-            border-bottom: 2px solid #e3d6cd;
+            color: #1e3a5f;  /* 深海军蓝 */
+            border-bottom: 2px solid #cbdae9;
             padding-bottom: 1.25rem;
             margin-bottom: 2.5rem;
             display: flex;
@@ -50,7 +50,7 @@
         .site-title .me {
             font-size: 1.2rem;
             font-weight: 400;
-            color: #a38d82;
+            color: #6f8faa;  /* 灰蓝 */
             letter-spacing: 0.02em;
             margin-left: auto;
         }
@@ -63,7 +63,7 @@
         .section-heading {
             font-size: 1.5rem;
             font-weight: 500;
-            color: #5f4e45;
+            color: #2a4b6e;
             margin-bottom: 1.25rem;
             display: flex;
             align-items: center;
@@ -71,10 +71,10 @@
         }
 
         .section-heading span {
-            background: #e9ddd5;
+            background: #d9e6f2;
             font-size: 0.9rem;
             font-weight: 400;
-            color: #6b5a50;
+            color: #3f5f7a;
             padding: 0.2rem 0.8rem;
             border-radius: 30px;
             letter-spacing: 0.01em;
@@ -91,8 +91,8 @@
             background: #ffffff;
             border-radius: 1.2rem;
             padding: 1.2rem 1.5rem;
-            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.02), 0 1px 2px rgba(0, 0, 0, 0.03);
-            border: 1px solid #f0e8e2;
+            box-shadow: 0 2px 6px rgba(30, 60, 90, 0.02), 0 1px 2px rgba(0, 0, 0, 0.02);
+            border: 1px solid #dce7f2;
             transition: all 0.15s ease;
             text-decoration: none;
             color: inherit;
@@ -101,39 +101,39 @@
         }
 
         .card:hover {
-            background: #fefcfb;
-            border-color: #d9c9bf;
-            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.04);
+            background: #f5faff;
+            border-color: #9bb7d4;
+            box-shadow: 0 8px 20px rgba(30, 70, 110, 0.08);
             transform: translateY(-2px);
         }
 
         .card-title {
             font-size: 1.3rem;
             font-weight: 500;
-            color: #3e332e;
+            color: #1f3a57;
             margin-bottom: 0.15rem;
             letter-spacing: -0.01em;
         }
 
         .card-sub {
             font-size: 0.85rem;
-            color: #a08e83;
+            color: #6f8aa3;
             text-transform: uppercase;
             letter-spacing: 0.03em;
             margin-top: 0.2rem;
-            border-top: 1px solid #f0e6df;
+            border-top: 1px solid #e1ecf5;
             padding-top: 0.6rem;
             display: flex;
             justify-content: space-between;
         }
 
-        /* 独立APP板块——特殊样式：当前为空，用一个轻提示 */
+        /* 独立APP板块——当前为空，用轻提示 */
         .empty-note {
-            background: #faf5f0;
+            background: #f1f7fd;
             border-radius: 1.2rem;
             padding: 1.5rem 2rem;
-            color: #9c8a7e;
-            border: 1px dashed #dbcbbf;
+            color: #6d8aa4;
+            border: 1px dashed #b7cee2;
             text-align: center;
             font-size: 1rem;
             font-style: italic;
@@ -141,22 +141,22 @@
 
         /* 关于我们区块 */
         .about-block {
-            background: #faf5f0;
+            background: #f1f7fd;
             border-radius: 1.5rem;
             padding: 2rem 2.2rem;
-            border: 1px solid #efe0d6;
+            border: 1px solid #cbdae9;
             margin-top: 0.5rem;
         }
 
         .about-text {
             max-width: 750px;
-            color: #4f423b;
+            color: #26445e;
             font-size: 1.05rem;
             line-height: 1.8;
         }
 
         .about-text strong {
-            color: #6b4f3e;
+            color: #1d4e7c;
             font-weight: 500;
         }
 
@@ -164,11 +164,11 @@
         .footer {
             margin-top: 3.5rem;
             padding-top: 1.5rem;
-            border-top: 1px solid #e9ddd5;
+            border-top: 1px solid #cbdae9;
             display: flex;
             justify-content: space-between;
             align-items: center;
-            color: #a08e83;
+            color: #6f8aa3;
             font-size: 0.9rem;
             flex-wrap: wrap;
             gap: 0.8rem;
@@ -182,7 +182,7 @@
             display: inline-block;
             width: 6px;
             height: 6px;
-            background: #c9b6a9;
+            background: #9bb4cc;
             border-radius: 50%;
             margin: 0 0.5rem;
             vertical-align: middle;
@@ -215,10 +215,6 @@
                 padding: 1.5rem;
             }
         }
-
-        /* 辅助间距 */
-        .mt-1 { margin-top: 0.5rem; }
-        .mb-0 { margin-bottom: 0; }
     </style>
 </head>
 <body>
@@ -256,15 +252,14 @@
             <div class="grid">
                 <div class="card">
                     <div class="card-title">ZML-Frame</div>
-                    <div class="card-sub">基础框架</div>
-                </div>
+                    <div class="card-sub">基础框架
                 <div class="card">
                     <div class="card-title">ZML-Down</div>
                     <div class="card-sub">下载管理</div>
                 </div>
                 <div class="card">
                     <div class="card-title">ZML-SEO</div>
-                    <div class="card-sub">搜索引擎优化</div>
+                    <div class="card-sub">SEO优化</div>
                 </div>
                 <div class="card">
                     <div class="card-title">ZML-Paint</div>
@@ -284,7 +279,7 @@
                 </div>
                 <div class="card">
                     <div class="card-title">ZML-Static</div>
-                    <div class="card-sub">静态缓存</div>
+                    <div class="card-sub">静态站点</div>
                 </div>
             </div>
         </div>
@@ -321,7 +316,7 @@
                 保留所有权利
             </div>
             <div class="version-note">
-                🌿 改版进行时
+                🌊 改版进行时
             </div>
         </div>
     </div>
