@@ -1,16 +1,45 @@
-## Hi there 👋
+# 紫茉莉.ME
 
-<!--
-**zimoli/zimoli** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### WordPress 主题
+
+#####  ZML-Flat
+
+##### ZML-Pure
+
+
+
+### WordPress插件
+
+##### ZML-Frame
+
+##### ZML-Down
+
+##### ZML-SEO
+
+##### ZML-Paint
+
+##### ZML-Visit
+
+##### ZML-Slug
+
+##### ZML-Push
+
+##### ZML-Static
+
+
+
+### 独立 APP
+
+
+
+### 关于我们
+
+紫茉莉.ME是紫茉莉系列产品的网站，主要包括 WordPress 主题、WordPress插件和其他独立 APP 的产品主页和说明文档，网站当前正在改版中，请耐心等待新版本。
+
+
+
+
+
+© 2026 紫茉莉.ME
